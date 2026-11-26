@@ -1,0 +1,1 @@
+import React from 'react';import {createRoot} from 'react-dom/client';import Page from './Page';import '../../../style.css';createRoot(document.getElementById('root')!).render(<React.StrictMode><main><Page/></main></React.StrictMode>);

@@ -1,0 +1,14 @@
+{
+  "name": "users",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite preview --port 4201 --strictPort"
+  },
+  "dependencies": {
+    "@demo/contracts": "*",
+    "@demo/ui": "*",
+    "@demo/auth-session": "*"
+  }
+}
